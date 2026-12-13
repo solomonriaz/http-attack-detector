@@ -1,0 +1,47 @@
+{
+  "data": {
+    "train_normal": 36000,
+    "train_attack": 12946,
+    "test_normal": 9296,
+    "test_attack": 12119,
+    "normal_paths": 28,
+    "attack_paths": 1613,
+    "test_attacks_on_known_paths": 9284
+  },
+  "shortcut_unknown_path_rule": {
+    "recall": 0.2527,
+    "false_positive_rate": 0.0
+  },
+  "signature_rules": {
+    "recall": 0.1351,
+    "false_positive_rate": 0.0
+  },
+  "char_ngram_logistic": {
+    "roc_auc": 0.9793,
+    "pr_auc": 0.9887,
+    "recall_at_1pct_fpr": 0.9161,
+    "recall_at_0.1pct_fpr": 0.881
+  },
+  "known_paths_only": {
+    "test_normal": 9296,
+    "test_attack": 9056,
+    "signature_rules": {
+      "recall": 0.1808,
+      "false_positive_rate": 0.0
+    },
+    "char_ngram_logistic": {
+      "roc_auc": 0.9877,
+      "pr_auc": 0.99,
+      "recall_at_1pct_fpr": 0.9107,
+      "recall_at_0.1pct_fpr": 0.8656
+    },
+    "char_ngram_logistic_values_only": {
+      "roc_auc": 0.9921,
+      "pr_auc": 0.9933,
+      "recall_at_1pct_fpr": 0.9265,
+      "recall_at_0.1pct_fpr": 0.8884
+    },
+    "missed_at_1pct_fpr": 666,
+    "missed_with_a_signature_match": 0
+  }
+}
