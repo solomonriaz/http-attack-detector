@@ -1,5 +1,7 @@
 # http-attack-detector
 
+[![tests](https://github.com/solomonriaz/http-attack-detector/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/http-attack-detector/actions/workflows/tests.yml)
+
 A detector for malicious HTTP requests, trained and tested on HTTP
 DATASET CSIC 2010, plus a careful look at what the usual near-perfect
 scores on this dataset are really measuring.
